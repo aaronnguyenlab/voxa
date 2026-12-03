@@ -5,6 +5,17 @@ Humanized & Personalized Writing AI
 
 Voxa refines English and Vietnamese drafts for clarity and readability while aiming to preserve the writer's meaning, facts, names, citations, links, numbers, and level of certainty.
 
+## Brand identity
+
+The supplied logo system presents Voxa's logo variations and tagline.
+
+<p><img src="assets/brand/voxa-logo-system.png" alt="Voxa logo system showing the primary wordmark, icon, stacked and monochrome lockups, and badge" width="640"></p>
+
+<details>
+<summary>View the Voxa launch poster</summary>
+<p><img src="assets/brand/voxa-launch-poster.png" alt="Voxa launch poster artwork with the logo, waveform illustration, and four writing-support panels" width="480"></p>
+</details>
+
 ## Start here
 
 - [Read the Vietnamese guide](README.vi.md)

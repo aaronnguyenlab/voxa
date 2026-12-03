@@ -5,6 +5,17 @@ AI chỉnh sửa và cá nhân hóa văn phong
 
 Voxa hỗ trợ chỉnh sửa bản nháp tiếng Anh và tiếng Việt cho rõ ràng, dễ đọc hơn, đồng thời hướng đến việc giữ nguyên ý nghĩa, dữ kiện, tên riêng, trích dẫn, liên kết, con số và mức độ chắc chắn của người viết.
 
+## Nhận diện thương hiệu
+
+Hệ thống logo được cung cấp giới thiệu các biến thể logo và câu tagline của Voxa.
+
+<p><img src="assets/brand/voxa-logo-system.png" alt="Hệ thống logo Voxa gồm logo chữ chính, biểu tượng, các bố cục ngang và dọc, phiên bản đơn sắc và huy hiệu" width="640"></p>
+
+<details>
+<summary>Xem poster giới thiệu Voxa</summary>
+<p><img src="assets/brand/voxa-launch-poster.png" alt="Poster Voxa với logo, hình minh họa dạng sóng và bốn khung nội dung về hỗ trợ viết" width="480"></p>
+</details>
+
 ## Bắt đầu
 
 - [Hướng dẫn tiếng Anh](README.md)
