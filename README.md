@@ -20,6 +20,6 @@ Writing suggestions can change nuance. Review every edit, especially factual cla
 
 ## Package and compatibility
 
-The package supplied for review is a Claude plugin. A ChatGPT-specific package has not been provided or verified. The package documentation lists Python 3 for local checks and `python-docx` for Word-file features. No GitHub Release is published yet.
+The supplied artifact is a Claude plugin package, not a ChatGPT/Gemini package. Its bundled README describes an alternate setup that requires `Voxa_Full_Specification.md`, which is absent from both this repository and the supplied package; ChatGPT/Gemini compatibility is therefore unverified. The package documentation lists Python 3 for local checks and `python-docx` for Word-file features. No GitHub Release is published yet.
 
 Voxa is part of [AI for Academic Productivity](https://github.com/aaronnguyenlab/ai-academic-productivity), alongside [Veyra](https://github.com/aaronnguyenlab/veyra) and [Nexora](https://github.com/aaronnguyenlab/nexora).
