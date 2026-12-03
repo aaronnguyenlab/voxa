@@ -1,0 +1,44 @@
+name: Bug report
+description: Report a reproducible Voxa issue without including private content.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include private drafts, personal information, credentials, or confidential material. For security concerns, follow SECURITY.md instead of posting technical details publicly.
+  - type: input
+    id: version
+    attributes:
+      label: Voxa version
+      description: Version shown by the package manifest, if available.
+      placeholder: "0.8.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: AI client, operating system, and relevant Python version.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you run?
+      description: Provide minimal steps with synthetic or sanitized text only.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Sanitized output
+      description: Remove names, drafts, personal information, and confidential data.
+    validations:
+      required: false
